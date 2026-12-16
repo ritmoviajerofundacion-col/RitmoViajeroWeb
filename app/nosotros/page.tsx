@@ -4,8 +4,8 @@ import PageHero from '@/components/PageHero';
 import Section from '@/components/Section';
 import StepList from '@/components/StepList';
 import { PASOS } from '@/lib/pasos';
-import fotoHistoria from '@/public/fotos/historia.jpg';
-import fotoTambores from '@/public/fotos/tambores.jpg';
+import fotoAyudas from '@/public/fotos/entrega-de-ayudas.jpg';
+import fotoNosotros from '@/public/fotos/nosotros.jpg';
 
 export const metadata: Metadata = { title: 'Nosotros' };
 
@@ -14,8 +14,8 @@ export default function NosotrosPage() {
     <>
       <PageHero
         title="Nosotros"
-        image={fotoTambores}
-        alt="Grupo de música tradicional del Pacífico tocando tambores"
+        image={fotoNosotros}
+        alt="Selfie de dos integrantes del equipo"
       />
 
       <Section title="¿Quiénes somos?" className="lectura">
@@ -34,8 +34,8 @@ export default function NosotrosPage() {
 
       <Section className="historia">
         <Image
-          src={fotoHistoria}
-          alt="Lanchero transportando tejas por el río"
+          src={fotoAyudas}
+          alt="Voluntaria coordina la entrega de ayudas desde un camión"
           sizes="(max-width: 800px) 90vw, 460px"
         />
         <div>

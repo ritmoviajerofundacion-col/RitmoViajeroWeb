@@ -8,7 +8,7 @@ import Ticker from '@/components/Ticker';
 import fotoAgua from '@/public/fotos/agua-y-energia.jpg';
 import fotoHistoria from '@/public/fotos/historia.jpg';
 import fotoPortada from '@/public/fotos/portada.jpg';
-import fotoTambores from '@/public/fotos/tambores.jpg';
+import fotoHumanos from '@/public/fotos/humanos-solidarios.jpg';
 import fotoViche from '@/public/fotos/ruta-del-viche.jpg';
 import humanosSolidarios from '@/public/marca/humanos-solidarios.svg';
 
@@ -34,7 +34,7 @@ const DESTACADOS: Card[] = [
     href: '/proyectos/ruta-del-viche',
     linkLabel: 'Conoce la ruta',
     image: fotoViche,
-    alt: 'Degustación de viche en comunidad',
+    alt: 'Hombre con gorra sostiene una botella pequeña junto a un camión',
     tag: 'Amé, Beté y Quibdó',
   },
   {
@@ -43,7 +43,7 @@ const DESTACADOS: Card[] = [
     href: '/proyectos/agua-y-energia',
     linkLabel: 'Conoce el proyecto',
     image: fotoAgua,
-    alt: 'Dos hombres navegan un río de selva en canoa de madera',
+    alt: 'Equipo y ayudas en una lancha de madera a la orilla del río',
     tag: 'Comunidades indígenas del Chocó',
   },
 ];
@@ -55,7 +55,7 @@ export default function InicioPage() {
         <Image
           className="portada-foto"
           src={fotoPortada}
-          alt="Hombre del Pacífico con los brazos abiertos frente al río"
+          alt="Voluntario sonriente en una lancha sobre el río"
           fill
           sizes="100vw"
           preload
@@ -79,7 +79,7 @@ export default function InicioPage() {
       <Section className="historia">
         <Image
           src={fotoHistoria}
-          alt="Lanchero transportando tejas por el río"
+          alt="Voluntario descarga tejas de una lancha a la orilla del río"
           sizes="(max-width: 800px) 90vw, 460px"
         />
         <div>
@@ -130,8 +130,8 @@ export default function InicioPage() {
         </div>
         <Image
           className="foto-arco"
-          src={fotoTambores}
-          alt="Grupo de música tradicional del Pacífico tocando tambores"
+          src={fotoHumanos}
+          alt="Joven sonriente camina de noche por una calle mojada"
           sizes="(max-width: 800px) 90vw, 500px"
         />
       </Section>

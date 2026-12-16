@@ -26,7 +26,7 @@ export default function RutaDelViche() {
         title="Ruta del Viche"
         lead="Una ruta que nace de la caña, atraviesa la tradición y transforma el territorio."
         image={fotoViche}
-        alt="Degustación de viche en comunidad"
+        alt="Hombre con gorra sostiene una botella pequeña junto a un camión"
       />
 
       <Section className="lectura introduccion">

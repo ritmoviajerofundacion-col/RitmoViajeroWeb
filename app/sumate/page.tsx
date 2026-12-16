@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import PageHero from '@/components/PageHero';
 import Section from '@/components/Section';
-import fotoAgua from '@/public/fotos/agua-y-energia.jpg';
+import fotoSumate from '@/public/fotos/sumate.jpg';
 
 export const metadata: Metadata = { title: 'Súmate' };
 
@@ -14,8 +14,8 @@ export default function SumatePage() {
     <>
       <PageHero
         title="Súmate"
-        image={fotoAgua}
-        alt="Dos hombres navegan un río de selva en canoa de madera"
+        image={fotoSumate}
+        alt="Selfie de una voluntaria con cara de sorpresa"
       />
 
       <Section id="dona" title="Dona" className="lectura">

@@ -1,7 +1,7 @@
 import HelpList, { type HelpItem } from '@/components/HelpList';
 import PageHero from '@/components/PageHero';
 import Section from '@/components/Section';
-import fotoAgua from '@/public/fotos/agua-y-energia.jpg';
+import fotoLancha from '@/public/fotos/lancha.jpg';
 
 const AYUDA: HelpItem[] = [
   { title: 'Realizando una donación económica', text: 'puedes aportar cualquier monto. Cada contribución suma y será destinada a financiar materiales, equipos, transporte, infraestructura y soluciones priorizadas junto con las comunidades.' },
@@ -18,8 +18,8 @@ export default function AguaYEnergia() {
       <PageHero
         title="Agua y energía"
         lead="Servicios básicos para comunidades. Infraestructura que nace de las necesidades del territorio."
-        image={fotoAgua}
-        alt="Dos hombres navegan un río de selva en canoa de madera"
+        image={fotoLancha}
+        alt="Joven con impermeable viaja en lancha por el río durante una misión"
       />
 
       <Section className="lectura introduccion">
